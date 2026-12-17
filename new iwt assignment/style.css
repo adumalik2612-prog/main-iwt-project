@@ -1,0 +1,320 @@
+@font-face {
+    font-family: 'Minetext';
+    src: url("mcbuildkit-pixel.ttf");
+}
+
+@font-face {
+    font-family: 'navtext';
+    src: url("Minecraftia-Regular.ttf");
+}
+body {
+    background-image: url("background.jpg");
+    overflow-x: hidden;
+}
+nav {
+    height: 50px;
+    width: 99vw;
+
+    
+    font-family:'navtext', sans-serif;
+    font-size: 13px;
+    display: flex;
+    
+    align-items: center;
+    
+    
+    
+    
+    
+}
+
+.navlinks {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin-left: auto;
+    margin-right: 30px;
+    
+}
+
+
+#hmi {
+    height:35px;
+}
+
+#abouti {
+    height: 35px;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+}
+
+#img1 {
+    height: 45px;
+    
+}
+
+#img2 {
+   display: inline-block;
+    height: 45px;
+}
+
+
+.strtcont {
+    background-image: url("Voxel\ Sunset\ Valley\ Panorama.png");
+    height: 52vh;
+    background-size: cover;
+    background-position: center bottom ;
+    background-repeat: no-repeat;
+    font-family: 'Minetext', sans-serif;
+    
+    padding-left: 120px;
+    font-weight: 900;
+    text-shadow: 3px 3px 2px black;
+    padding-top: 70px;
+
+}
+
+.strtcont p{
+    margin: 0;
+}
+
+#p1 {
+    color: white;
+    font-size: 50px;
+}
+
+#p2 {
+    color: greenyellow;
+    font-size: 65px;
+}
+
+#p3 {
+    color:lightgray;
+    font-size: 23px;
+}
+
+
+#button1 {
+    text-decoration: none;
+    color:white;
+    position: relative;
+    display: inline-block;
+    transition: transform 0.2s ease;
+}
+#button1 img{
+    width: 290px;
+    margin-top: 20px;
+    display: block;
+}
+
+
+
+#button1 span{
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    font-size: 18px;
+    white-space: nowrap;
+    
+}
+
+#button1:hover{
+    transform: scale(1.1);
+    filter: brightness(1.2);
+}
+
+.shortcuts {
+    display: flex;
+    gap:150px;
+    margin-top: 2%;
+    margin-left: 3%;
+}
+
+#biomscut {
+    border: 2px solid lightgray;
+    background-color: rgba(211, 211,211,0.2);
+    width:360px;
+    height:170px;
+    border-radius: 10px;
+    position: relative;
+
+}
+
+#biomi {
+    position: absolute;
+    top:10%;
+    left:2%;
+    width: 200px;
+    display: block;
+}
+
+#p4 {
+    font-family: 'navtext',sans-serif;
+    position: absolute;
+    top:5%;
+    left: 50%;
+    color: white;
+}
+
+#p5 {
+    position: absolute;
+    top: 25%;
+    left: 50%;
+    color:lightgrey;
+    font-size: 15px;
+    
+}
+
+#p5 a{
+    text-decoration: none;
+    color: greenyellow;
+    font-family: 'minetext',sans-serif;
+}
+
+#craftcut {
+    border: 2px solid lightgray;
+    background-color: rgba(211, 211,211,0.2);
+    width:360px;
+    height:170px;
+    border-radius: 10px;
+    position: relative;
+
+}
+
+#crafti {
+    position: absolute;
+    top:10%;
+    left:2%;
+    width: 150px;
+    display: block;
+}
+
+#p6 {
+    font-family: 'navtext',sans-serif;
+    position: absolute;
+    top:5%;
+    left: 50%;
+    color: white;
+}
+
+#p7 {
+    position: absolute;
+    top: 25%;
+    left: 50%;
+    color:lightgrey;
+    font-size: 15px;
+    
+}
+
+#p7 a{
+    text-decoration: none;
+    color: greenyellow;
+    font-family: 'minetext',sans-serif;
+}
+
+#surcut {
+    border: 2px solid lightgray;
+    background-color: rgba(211, 211,211,0.2);
+    width:360px;
+    height:170px;
+    border-radius: 10px;
+    position: relative;
+
+}
+
+#suri {
+    position: absolute;
+    top:10%;
+    left:0%;
+    width: 250px;
+    display: block;
+    margin-left: 0px;
+}
+
+#p8 {
+    font-family: 'navtext',sans-serif;
+    position: absolute;
+    top:5%;
+    left: 50%;
+    color: white;
+}
+
+#p9 {
+    position: absolute;
+    top: 25%;
+    left: 50%;
+    color:lightgrey;
+    font-size: 15px;
+    
+}
+
+#p9 a{
+    text-decoration: none;
+    color: greenyellow;
+    font-family: 'Minetext',sans-serif;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 50px;
+    column-gap: 170px;
+    margin-top: 30px;
+
+    margin-left: 60px;
+    margin-right: 60px;
+}
+
+#gh {
+    font-family: 'Minetext',sans-serif;
+    color: white;
+    font-size: 30px;
+    margin-left: 30px;
+}
+
+#s1ti    {
+    border-radius: 10px;
+    width: 300px;
+    transition: transform 0.2s ease-in;
+}
+
+
+#s1ti:hover{
+   transform: scale(1.1);
+}
+
+#n2di {
+    border-radius: 10px;
+    width: 400px;
+    height:380px;
+    transition: transform 0.2s ease-in;
+}
+
+#n2di:hover{
+    transform: scale(1.1);
+}
+
+#r3di {
+    border-radius: 10px;
+    width: 295px;
+    transition: transform 0.2s ease-in;
+}
+
+#r3di:hover{
+    transform: scale(1.1);
+}
+
+
+#t4hi {
+    border-radius: 10px;
+    width: 300px;
+    transition: transform 0.2s ease-in;
+}
+
+#t4hi:hover{
+    transform: scale(1.1);
+}
